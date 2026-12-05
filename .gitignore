@@ -8,3 +8,4 @@ venv/
 .vscode/
 reports/
 .gitignore
+gen_sprite.py

@@ -14,6 +14,7 @@ DESKTOP_FILE = AUTOSTART_DIR / "desktop-mate.desktop"
 def _entry_text():
     python = sys.executable
     main_py = ROOT / "main.py"
+
     return (
         "[Desktop Entry]\n"
         "Type=Application\n"

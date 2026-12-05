@@ -71,4 +71,7 @@ Here's config file `~/.config/desktop-mate/settings.json` for easy access use bu
 - **dialogues**
 - **coding**
 - **contact: greenyspace@proton.me**
+<<<<<<< HEAD
 
+=======
+>>>>>>> 977bde2 (Cleaning-codebase)

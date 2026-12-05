@@ -33,34 +33,43 @@ SLEEP_IDLE_S = 60
 
 def get_spritesheet(name=None):
     comp = str(name or COMPANION).lower()
-    p = ASSETS / f"spritesheet_{comp}.png"
-    if p.exists():
-        return p
+    path = ASSETS / f"spritesheet_{comp}.png"
+
+    if path.exists():
+        return path
+
     return ASSETS / "spritesheet.png"
 
 
 def _load_user_settings():
     if not CONFIG_FILE.exists():
         return
+
     try:
         data = json.loads(CONFIG_FILE.read_text())
     except (json.JSONDecodeError, OSError):
         return
-    g = globals()
+
+    settings = globals()
+
     for key, value in data.items():
         name = key.upper()
-        if name in g and not name.startswith("_") and name.isupper():
-            g[name] = value
+
+        if name in settings and not name.startswith("_") and name.isupper():
+            settings[name] = value
 
 
 def save_user_settings(settings_dict):
     CONFIG_DIR.mkdir(parents=True, exist_ok=True)
+
     existing = {}
+
     if CONFIG_FILE.exists():
         try:
             existing = json.loads(CONFIG_FILE.read_text())
         except (json.JSONDecodeError, OSError):
             existing = {}
+
     existing.update(settings_dict)
     CONFIG_FILE.write_text(json.dumps(existing, indent=2))
 
