@@ -1,3 +1,6 @@
+
+# this pixel map is ai generated but the art is mine, so please do not use it without my permission.
+
 from PIL import Image, ImageDraw
 from pathlib import Path
 
