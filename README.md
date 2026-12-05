@@ -67,14 +67,8 @@ Here's config file `~/.config/desktop-mate/settings.json` for easy access use bu
 ---
 
 ## participating
-<<<<<<< HEAD
 - **New Spritesheet**
 - **dialogues**
 - **coding**
 - **contact: greenyspace@proton.me**
-=======
- **New Spritesheet**
- **dialogues**
- **coding**
- **contact: greenyspace@proton.me**
->>>>>>> 86390af (fix)
+
