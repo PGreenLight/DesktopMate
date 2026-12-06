@@ -8,7 +8,7 @@ CONFIG_DIR = Path.home() / ".config" / "desktop-mate"
 CONFIG_FILE = CONFIG_DIR / "settings.json"
 
 COMPANION = "cat"
-COMPANIONS = ["cat", "dog", "alien", "robot"]
+COMPANIONS = ["cat", "dog", "alien", "robot", "guardian"]
 
 SPRITE_SIZE = 32
 SCALE = 4
