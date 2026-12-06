@@ -12,7 +12,7 @@ DesktopMates For everyone
 
 - **Dog** Barking With a Meaning 
 
-- **Alien** We couldn't find what sex is it but its from mars we call it alien no one likes it
+- **Alien** We couldn't find what sex it is but its from mars we call it alien no one likes it
 
 - **Robot** Our Lovely Assistant
 
