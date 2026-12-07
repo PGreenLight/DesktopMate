@@ -3,12 +3,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 ASSETS = ROOT / "assets"
+custom_assets = ROOT / "custom-assets"
 
 CONFIG_DIR = Path.home() / ".config" / "desktop-mate"
 CONFIG_FILE = CONFIG_DIR / "settings.json"
 
-COMPANION = "cat"
+COMPANION = "guardian"
 COMPANIONS = ["cat", "dog", "alien", "robot", "guardian"]
+custom_companions = ["placeholder"]
 
 SPRITE_SIZE = 32
 SCALE = 4
@@ -31,9 +33,12 @@ ALLOW_SLEEP = True
 SLEEP_IDLE_S = 60
 
 
-def get_spritesheet(name=None):
+def get_spritesheet(name=None, is_custom=False):
     comp = str(name or COMPANION).lower()
-    path = ASSETS / f"spritesheet_{comp}.png"
+    if is_custom is None:
+        path = ASSETS / f"spritesheet_{comp}.png"
+    else:
+        path = custom_assets / f"spritesheet_{comp}.png"
 
     if path.exists():
         return path
@@ -76,5 +81,5 @@ def save_user_settings(settings_dict):
 
 _load_user_settings()
 
-SPRITESHEET = get_spritesheet()
+SPRITESHEET = get_spritesheet(COMPANION) if COMPANION in COMPANIONS else get_spritesheet(COMPANION, is_custom=True)
 DISPLAY_SIZE = SPRITE_SIZE * SCALE

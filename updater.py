@@ -58,14 +58,6 @@ class UpdateWorker(QThread):
                 self.finished.emit(False, False, f"Pull failed: {err}")
                 return
 
-            subprocess.run(
-                [sys.executable, str(ROOT / "gen_sprite.py")],
-                cwd=ROOT,
-                capture_output=True,
-                text=True,
-                timeout=10,
-            )
-
             new_rev = subprocess.run(
                 ["git", "rev-parse", "HEAD"],
                 cwd=ROOT,

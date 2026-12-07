@@ -47,6 +47,10 @@ class SettingsDialog(QDialog):
 
         index = self.companion_combo.findData(
             config.COMPANION.lower()
+            
+            if config.custom_companions.lower() == ["placeholder"]:
+                continue
+            else: config.custom_companions.lower()
         )
 
         if index >= 0:
