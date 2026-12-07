@@ -41,7 +41,7 @@ class SettingsDialog(QDialog):
 
         companion_list = config.COMPANIONS + [
             c for c in config.custom_companions
-                if c != ["placeholder"]
+                if c != ["placeholder"] and c != "placeholder"
         ]
 
         for companion in companion_list:
@@ -54,7 +54,7 @@ class SettingsDialog(QDialog):
             config.COMPANION.lower()
         )
 
-        if idex >= 0:
+        if index >= 0:
             self.companion_combo.setCurrentIndex(index)
 
         app_layout.addRow(

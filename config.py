@@ -10,7 +10,7 @@ CONFIG_FILE = CONFIG_DIR / "settings.json"
 
 COMPANION = "guardian"
 COMPANIONS = ["cat", "dog", "alien", "robot", "guardian"]
-custom_companions = ["placeholder"]
+custom_companions = ["dude"]
 
 SPRITE_SIZE = 32
 SCALE = 4
@@ -43,7 +43,7 @@ def get_spritesheet(name=None, is_custom=False):
     if path.exists():
         return path
 
-    return ASSETS / "spritesheet.png"
+    return ASSETS / f"spritesheet_{comp}.png"
 
 
 def _load_user_settings():
