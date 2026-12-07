@@ -58,6 +58,14 @@ python3 main.py
 | **Pause** | Toggle **Pause** in the menu |
 | **Quit** | focus the window and press `Q` |
 
+
+---
+## Customizing Your **Mate**
+
+### [Guide](custom-asset/GUIDE.MD)
+
+---
+
 ---
 
 ## Configuration
