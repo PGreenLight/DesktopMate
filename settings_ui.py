@@ -40,8 +40,8 @@ class SettingsDialog(QDialog):
         self.companion_combo = QComboBox()
 
         companion_list = config.COMPANIONS + [
-            for _ in config.custom_companions:
-                if _ != ["placeholder"]
+            c for c in config.custom_companions
+                if c != ["placeholder"]
         ]
 
         for companion in companion_list:
