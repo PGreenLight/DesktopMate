@@ -39,21 +39,22 @@ class SettingsDialog(QDialog):
 
         self.companion_combo = QComboBox()
 
-        for companion in config.COMPANIONS:
+        companion_list = config.COMPANIONS + [
+            for _ in config.custom_companions:
+                if _ != ["placeholder"]
+        ]
+
+        for companion in companion_list:
             self.companion_combo.addItem(
                 companion.capitalize(),
                 companion,
             )
-
+        
         index = self.companion_combo.findData(
             config.COMPANION.lower()
-            
-            if config.custom_companions.lower() == ["placeholder"]:
-                continue
-            else: config.custom_companions.lower()
         )
 
-        if index >= 0:
+        if idex >= 0:
             self.companion_combo.setCurrentIndex(index)
 
         app_layout.addRow(
