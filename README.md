@@ -1,12 +1,12 @@
-# DesktopMate
+# GreenPal
 
-You're Favorite Desktopmate Lightwight and Ready to Keep You Company Day & Night 
+You're Favorite Pal Lightwight and Ready to Keep You Company Day & Night 
 
 ---
 
 ## Companions
 
-DesktopMates For everyone
+A Pal For everyone
 
 - **Cat** We all Know What Cats Sounds Like If They Could Speak
 

@@ -27,7 +27,7 @@ qInstallMessageHandler(_filter_qt_messages)
 
 from PyQt5.QtWidgets import QApplication, QSystemTrayIcon
 
-from mate import Mate
+from pal import Mate
 from triggers import Triggers
 from actions import Launcher
 from tray import build_tray
