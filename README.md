@@ -38,8 +38,8 @@ A Pal For everyone
 ### Installtion
 
 ```bash
-git clone https://github.com/PGreenLight/DesktopMate.git
-cd DesktopMate
+git clone https://github.com/PGreenLight/Greenpal.git
+cd Greenpal
 python -m venv .venv && source venv/bin/activate
 pip install PyQt5 Pillow psutil
 python3 main.py
@@ -60,7 +60,7 @@ python3 main.py
 
 
 ---
-## Customizing Your **Mate**
+## Customizing Your **Pal**
 
 ### [Guide](custom-asset/GUIDE.MD)
 
