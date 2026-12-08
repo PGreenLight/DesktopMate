@@ -7,10 +7,15 @@ This guide is about how to make you're own spritesheets for the desktopmate and 
 
 # The Grid
 ![Grid Picture](Assets/GuideAsset.png)
-|Row 1|idle1|idle2|idle3|idle4|
-|Row 2|talk1|talk2|talk3|talk4|
-|Row 3|grab1|grab2|empty|empty|
-|Row 4|fall1|fall2|empty|empty|
+
+# Grid Map
+
+| Rows | 1 | 2 | 3 | 4 |
+| :--- | :--- | :--- | :--- | :--- |
+| Row 1 | idle1 | idle2 | idle3 | idle4 |
+| Row 2 | talk1 | talk2 | talk3 | talk4 |
+| Row 3 | grab1 | grab2 | empty | empty |
+| Row 4 | fall1 | fall2 | empty | empty |
 
 **128px**total grid With each character up to **32px**
 
