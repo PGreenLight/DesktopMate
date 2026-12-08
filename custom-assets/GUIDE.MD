@@ -20,8 +20,12 @@ This guide is about how to make you're own spritesheets for the desktopmate and 
 **128px**total grid With each character up to **32px**
 
 # Instructions
-- step 1: After You Made the **spritesheet** copy it inside **custom-assets** folder
+- step 1: After You Made the **spritesheet** name it **spritesheet_{Your-Companion-name}**copy it inside **custom-assets** folder
 
 - step 2: edit **config.py** line 13 replace "placeholder" with your companion name
 
 - step 3: restart the app and you should see the new companion You just made in the menu
+
+## For Any further Questions
+- email: greenyspace@proton.me
+- also i'd be so happy if you share your sprite sheets from email <3
