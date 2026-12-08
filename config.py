@@ -8,9 +8,9 @@ custom_assets = ROOT / "custom-assets"
 CONFIG_DIR = Path.home() / ".config" / "desktop-mate"
 CONFIG_FILE = CONFIG_DIR / "settings.json"
 
-COMPANION = "guardian"
+COMPANION = "gaurdian"
 COMPANIONS = ["cat", "dog", "alien", "robot", "guardian"]
-custom_companions = ["dude"]
+custom_companions = ["test", "placeholder"]
 
 SPRITE_SIZE = 32
 SCALE = 4

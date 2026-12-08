@@ -122,7 +122,12 @@ class Mate(QWidget):
 
         comp_menu = menu.addMenu("Companion")
 
-        for comp in config.COMPANIONS:
+        companion_list = config.COMPANIONS + [
+            c for c in config.custom_companions
+                if c != ["placeholder"] and c != "placeholder"
+        ]
+
+        for comp in companion_list:
             action = comp_menu.addAction(comp.capitalize())
             action.setCheckable(True)
             action.setChecked(config.COMPANION.lower() == comp)
@@ -200,9 +205,10 @@ class Mate(QWidget):
         sheet = QPixmap(str(target))
 
         if sheet.isNull():
-            raise FileNotFoundError(
-                f"Could not load {target}. Run: python3 gen_sprite.py"
-            )
+            print(f"Failed to load spritesheet: {target}")
+            config.save_user_settings({
+                "COMPANION": "cat",
+            })
 
         rows = sheet.height() // SPRITE_SIZE
         cols = sheet.width() // SPRITE_SIZE
