@@ -1,4 +1,3 @@
-
 import os
 import sys
 
@@ -41,23 +40,23 @@ def main():
     triggers = Triggers()
     launcher = Launcher()
 
-    mate = Mate()
-    triggers.triggered.connect(mate.on_event)
+    lixie = Lixie()
+    triggers.triggered.connect(lixie.on_event)
 
-    mate.setup_context_menu(
+    lixie.setup_context_menu(
         app,
         triggers,
         launcher,
     )
 
-    mate.show()
+    lixie.show()
 
     tray = None
 
     if QSystemTrayIcon.isSystemTrayAvailable():
         tray = build_tray(
             app,
-            mate,
+            lixie,
             triggers,
             launcher,
         )

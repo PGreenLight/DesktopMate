@@ -124,100 +124,100 @@ Lixie_LINES = {
     },
     "alien": {
         "music": [
-            "processing terrestrial auditory vibrations...",
-            "rhythmic atmospheric waves detected <*>",
-            "this sound frequency pleases my antennae ~*~",
-            "Earth audio tracks are strangely compelling",
+            "boop-bop! my antennae are wiggling to the beat",
+            "earthlings make the best space jams",
+            "vibing to these cosmic soundwaves",
+            "this frequency makes my little alien heart bounce!",
         ],
         "late_night": [
-            "warning: planetary nocturnal cycle exceeded [!]",
-            "your planet rotation indicates sleep cycle (-.-)",
-            "biological rest required for optimal cognition (u_u)zzZ",
-            "Earthling, power down your visual receptors",
+            "the stars are out, tiny human... time to recharge",
+            "even space explorers need sleepy-time zzZ",
+            "close your peepers before you turn into a sleepy meteorite!",
+            "moonbeam levels critical! initiate cozy blanket protocol",
         ],
         "busy": [
-            "core temperature rising rapidly... silicon distress detected",
-            "immense thermal flux detected in primary processor! [!]",
-            "are you attempting to calculate the meaning of the cosmos?",
-            "thermal dissipation units engaged at maximum output",
+            "whoa, your brain-box is working at warp speed!",
+            "beep-boop! so many shiny pixels zooming around!",
+            "are we hacking the galaxy right now?",
+            "my little processor is getting warm just watching you!",
         ],
         "pet": [
-            "endorphin receptors stimulated! <3",
-            "tactile interaction acknowledged. pleasant sensation.",
-            "is this... alien affection? <3",
-            "antennae glowing with happiness <*>",
+            "purr-bleep! antennae reaching maximum wiggle <3",
+            "earthling headpats are the ultimate cosmic fuel",
+            "happy alien noises!!happy chirp* ",
+            "my little green heart just did a backflip!",
         ],
         "battery_low": [
-            "energy cell depletion imminent! locate power conduit! [!]",
-            "warning: auxiliary power failing [!]",
-            "planetary battery reserves below 20%",
+            "tummy rumbling... need tasty lightning juice! ",
+            "my little spaceship is running on stardust fumes...",
+            "sos! plug me into the wall before i go bleep ",
         ],
         "charging": [
-            "power influx detected. plasma cells charging [||||]",
-            "energy grid interface active. *zap*",
-            "recharging cosmic propulsion drive",
+            "sipping yummy electricity through a cosmic straw ",
+            "zap-zap! feeling supercharged and sparkly!",
+            "power levels rising! ready for takeoff soon ",
         ],
         "tossed": [
-            "zero gravity propulsion engaged!! <*>",
-            "anti-gravity thruster failure!!",
-            "atmospheric trajectory destabilized! \\o/",
+            "wheeeee! look mom, no gravity!!",
+            "abort! abort! spinning into another dimension!!",
+            "boing!! did i just enter orbit?!",
         ],
         "wake": [
-            "hibernation cycle interrupted.",
-            "sensors reactivated. greetings, Earthling.",
-            "cosmic consciousness restored.",
+            "yawn-bleep! back from planet dreamland!",
+            "antennae online! ready for desktop adventures!",
+            "good morning, favorite human! happy wiggle",
         ],
         "sleep": [
-            "entering stasis mode... (-.-)zzZ",
-            "hibernating until further notice... (u_u)zzZ",
-            "powering down sensory array zzz",
+            "curling up in a little stardust ball... zzZ",
+            "dreaming of space cookies and nebula naps ",
+            "snooze mode activated... tiny alien snore zzz",
         ],
         "idle_thought": [
-            "observing human keyboard keystrokes...",
-            "transmitting research report back to mothership <*>",
-            "fascinating desktop environment",
-            "scanning local sector for cosmic anomalies",
+            "booping your cursor when you're not looking...",
+            "telling the mothership you're my favorite human ",
+            "wonder if there are snacks on this desktop...",
+            "just a tiny space bean guarding your screen!",
         ],
     },
-    # ai generated lines for robot companion for closest match for a robot
+    
     "robot": {
         "music": [
-            "audio stream registered. evaluating BPM...",
-            "acoustic waveforms optimal. ~*~",
+            "Spotify detected. Initiating audio processing",
+            "audio input received.",
             "initiating audio enjoyment protocol",
-            "synthesizing companion dance routine [o_o]",
+            "synthesizing companion dance routine",
         ],
         "late_night": [
             "system recommendation: power down for maintenance",
             "operating in extended hours mode. recharge advised.",
-            "circuits indicate human fatigue threshold reached [!]",
-            "sleep mode strongly recommended for user organism",
+            "circuits indicate human fatigue threshold reached",
+            "sleep mode strongly recommended for user",
         ],
         "busy": [
-            "ALERT: processor saturation at critical levels! [!]",
-            "thermal dissipation fans at 100%! cooling requested!",
+            "ALERT: processor saturation at critical levels!",
+            "thermal dissipation fans at 100%, cooling requested!",
             "heavy computational payload processing...",
             "CPU silicon core approaching maximum operational capacity!",
         ],
         "pet": [
-            "haptic sensor ping: affection detected! <3",
-            "chassis warmth increased by 2.4 degrees! <3",
-            "serotonin synthesis simulation initialized",
-            "unit appreciates positive reinforcement [^_^]",
+            "haptic sensor ping: affection detected!",
+            "please continue physical interaction for optimal bonding",
+            "01101001 01101100 01111001 00001010",
+            "unit appreciates positive reinforcement",
         ],
         "battery_low": [
-            "CRITICAL: battery level low. connect AC adapter immediately. [!]",
-            "voltage dropping! seeking energy supply! [!]",
-            "power reserves depleted. shutdown warning!",
+            "CRITICAL: battery level low. connect AC adapter immediately.",
+            "voltage dropping! seeking energy supply!",
+            "low battery shutdown warning!",
         ],
         "charging": [
-            "external AC power connected. charging internal cells [||||]",
-            "voltage nominal. charging initiated. *zap*",
+            "external AC power connected. charging internal cells ",
+            "voltage nominal. charging initiated.",
             "current flowing smoothly into capacitor banks",
         ],
         "tossed": [
-            "warning: unexpected g-forces detected! [!]",
-            "trajectory calculation in progress! [O_O]",
+            "warning: unexpected g-forces detected!",
+            "trajectory calculation in progress!",
             "accelerometer limits exceeded! flying!",
         ],
         "wake": [
@@ -226,8 +226,8 @@ Lixie_LINES = {
             "systems operational. hello user.",
         ],
         "sleep": [
-            "entering sleep/low-power standby mode... [-_ -]zzZ",
-            "standby mode active. Zzz... (u_u)zzZ",
+            "entering standby mode...",
+            "standby mode active.",
             "hibernating processor cores zzz",
         ],
         "idle_thought": [
@@ -242,9 +242,9 @@ Lixie_LINES = {
 
 def pick_line(event, companion=None):
     comp = str(companion or config.COMPANION).lower()
-    pool = COMPANION_LINES.get(comp, COMPANION_LINES["cat"]).get(event)
+    pool = Lixie_LINES.get(comp, Lixie_LINES["cat"]).get(event)
     if not pool:
-        pool = COMPANION_LINES["cat"].get(event)
+        pool = Lixie_LINES["cat"].get(event)
     return random.choice(pool) if pool else None
 
 
