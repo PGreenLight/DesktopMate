@@ -1,5 +1,5 @@
 # Guide
-This guide is about how to make you're own spritesheets for the desktopmate and use them just like normal 
+This guide is about how to make you're own spritesheets for Lixie and use them just like normal 
  
 # Skills
 - Pixelart

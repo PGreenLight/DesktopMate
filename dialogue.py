@@ -7,7 +7,7 @@ from PyQt5.QtCore import Qt, QTimer, QPoint, QRectF
 import config
 from config import BUBBLE_MS
 
-COMPANION_LINES = {
+Lixie_LINES = {
     "cat": {
         "music": [
             "Oh yeah, this song is purrfect!",

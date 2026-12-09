@@ -5,7 +5,7 @@ ROOT = Path(__file__).parent
 ASSETS = ROOT / "assets"
 custom_assets = ROOT / "custom-assets"
 
-CONFIG_DIR = Path.home() / ".config" / "desktop-mate"
+CONFIG_DIR = Path.home() / ".config" / "lixie"
 CONFIG_FILE = CONFIG_DIR / "settings.json"
 
 COMPANION = "gaurdian"

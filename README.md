@@ -1,12 +1,14 @@
-# GreenPal
+# Lixie
 
-You're Favorite Pal Lightwight and Ready to Keep You Company Day & Night 
+Lixie Pixelart Companion Lightwight and Ready to Keep You Company Day & Night 
 
 ---
 
-## Companions
+## Lixies
 
 A Pal For everyone
+
+- **guardian** Always angry, but she protect you from everyone 
 
 - **Cat** We all Know What Cats Sounds Like If They Could Speak
 
@@ -60,9 +62,9 @@ python3 main.py
 
 
 ---
-## Customizing Your **Pal**
+## Customizing Your **Lixie**
 
-### [Guide](custom-asset/GUIDE.MD)
+### [Guide](custom-assets/GUIDE.MD)
 
 ---
 

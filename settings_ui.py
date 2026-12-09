@@ -26,7 +26,7 @@ class SettingsDialog(QDialog):
         self.triggers = triggers
         self._worker = None
 
-        self.setWindowTitle("Desktop Mate Settings")
+        self.setWindowTitle("GreenPal Settings")
         self.setWindowFlags(
             self.windowFlags() & ~Qt.WindowContextHelpButtonHint
         )

@@ -27,7 +27,7 @@ qInstallMessageHandler(_filter_qt_messages)
 
 from PyQt5.QtWidgets import QApplication, QSystemTrayIcon
 
-from pal import Mate
+from lixie import Lixie
 from triggers import Triggers
 from actions import Launcher
 from tray import build_tray
@@ -35,7 +35,7 @@ from tray import build_tray
 
 def main():
     app = QApplication(sys.argv)
-    app.setApplicationName("DesktopMate")
+    app.setApplicationName("Lixie")
     app.setQuitOnLastWindowClosed(False)
 
     triggers = Triggers()

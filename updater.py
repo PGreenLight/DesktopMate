@@ -43,7 +43,7 @@ class UpdateWorker(QThread):
                 return
 
             if local_rev == remote_rev:
-                self.finished.emit(True, False, f"DesktopMate is up to date ({local_rev[:7]})")
+                self.finished.emit(True, False, f"GreenPal is up to date ({local_rev[:7]})")
                 return
 
             pull = subprocess.run(

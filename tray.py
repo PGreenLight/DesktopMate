@@ -7,11 +7,11 @@ import config
 from settings_ui import open_settings
 
 
-def build_tray(app, mate, triggers, launcher):
-    icon = QIcon(mate.frames[0][0])
+def build_tray(app, lixie, triggers, launcher):
+    icon = QIcon(lixie.frames[0][0])
 
     tray = QSystemTrayIcon(icon)
-    tray.setToolTip("Desktop Mate")
+    tray.setToolTip("Lixie")
 
     menu = QMenu()
 
@@ -19,8 +19,8 @@ def build_tray(app, mate, triggers, launcher):
     comp_actions = {}
 
     def choose_companion(companion):
-        mate.set_companion(companion)
-        tray.setIcon(QIcon(mate.frames[0][0]))
+        lixie.set_companion(companion)
+        tray.setIcon(QIcon(lixie.frames[0][0]))
 
         for name, action in comp_actions.items():
             action.setChecked(name == companion)
@@ -40,7 +40,7 @@ def build_tray(app, mate, triggers, launcher):
     pause.setCheckable(True)
 
     def on_pause(checked):
-        mate.set_paused(checked)
+        lixie.set_paused(checked)
         triggers.set_paused(checked)
 
     pause.toggled.connect(on_pause)
@@ -57,13 +57,13 @@ def build_tray(app, mate, triggers, launcher):
 
     settings_item = menu.addAction("Settings...")
     settings_item.triggered.connect(
-        lambda: open_settings(mate=mate, triggers=triggers)
+        lambda: open_settings(lixie=lixie, triggers=triggers)
     )
 
     update_item = menu.addAction("Check for Updates...")
     update_item.triggered.connect(
         lambda: open_settings(
-            mate=mate,
+            lixie=lixie,
             triggers=triggers,
             check_updates=True,
         )
