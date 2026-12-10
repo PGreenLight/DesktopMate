@@ -4,11 +4,13 @@ Lixie Pixelart Companion Lightwight and Ready to Keep You Company Day & Night
 
 ---
 
+![Guardian-showcase-gif](custom-assets/Assets/gurdian_showcase.gif)
+
 ## Lixies
 
 A Lixie For everyone
 
-- **guardian** Always angry, but she protect you from everyone 
+- **Guardian** Always angry, but she protect you from everyone 
 
 - **Cat** We all Know What Cats Sounds Like If They Could Speak
 
