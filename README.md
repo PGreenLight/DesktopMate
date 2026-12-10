@@ -4,7 +4,7 @@ Lixie Pixelart Companion Lightwight and Ready to Keep You Company Day & Night
 
 ---
 
-![Guardian-showcase-gif](custom-assets/Assets/gurdian_showcase.gif = 350x350)
+<a href="url"><img src="custom-assets/Assets/gurdian_showcase.gif" align="left" height="48" width="48" ></a>
 
 ## Lixies
 
