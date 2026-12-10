@@ -8,9 +8,9 @@ custom_assets = ROOT / "custom-assets"
 CONFIG_DIR = Path.home() / ".config" / "lixie"
 CONFIG_FILE = CONFIG_DIR / "settings.json"
 
-COMPANION = "gaurdian"
+COMPANION = "guardian"
 COMPANIONS = ["cat", "dog", "alien", "robot", "guardian"]
-custom_companions = ["test", "placeholder"]
+custom_companions = ["placeholder"]
 
 SPRITE_SIZE = 32
 SCALE = 4

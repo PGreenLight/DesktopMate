@@ -19,14 +19,14 @@ from updater import UpdateWorker, restart_app
 
 
 class SettingsDialog(QDialog):
-    def __init__(self, mate=None, triggers=None, parent=None):
+    def __init__(self, lixie=None, triggers=None, parent=None):
         super().__init__(parent)
 
-        self.mate = mate
+        self.lixie = lixie
         self.triggers = triggers
         self._worker = None
 
-        self.setWindowTitle("GreenPal Settings")
+        self.setWindowTitle("Lixie Settings")
         self.setWindowFlags(
             self.windowFlags() & ~Qt.WindowContextHelpButtonHint
         )
@@ -266,9 +266,9 @@ class SettingsDialog(QDialog):
             self.autostart_check.isChecked()
         )
 
-        if self.mate:
-            self.mate.set_companion(new_companion)
-            self.mate.apply_scale()
+        if self.lixie:
+            self.lixie.set_companion(new_companion)
+            self.lixie.apply_scale()
 
         if self.triggers:
             self.triggers.timer.setInterval(new_poll)
@@ -279,7 +279,7 @@ class SettingsDialog(QDialog):
 _settings_instance = None
 
 
-def open_settings(mate=None, triggers=None, check_updates=False):
+def open_settings(lixie=None, triggers=None, check_updates=False):
     global _settings_instance
 
     if (
@@ -287,7 +287,7 @@ def open_settings(mate=None, triggers=None, check_updates=False):
         or not _settings_instance.isVisible()
     ):
         _settings_instance = SettingsDialog(
-            mate=mate,
+            lixie=lixie,
             triggers=triggers,
         )
         _settings_instance.show()

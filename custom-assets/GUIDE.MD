@@ -20,7 +20,7 @@ This guide is about how to make you're own spritesheets for Lixie and use them j
 **128px** total grid With each character up to **32px**
 
 # Instructions
-- step 1: After You Made the **spritesheet** name it **spritesheet_{Your-Companion-name}** copy it inside **custom-assets** folder
+- step 1: After You Made the **spritesheet** name it **spritesheet_{Your-Companion-name}.png lowercase** copy it inside **custom-assets** folder
 
 - step 2: edit **config.py** line 13 replace "placeholder" with your companion name
 

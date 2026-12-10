@@ -21,7 +21,7 @@ from dialogue import SpeechBubble, pick_line
 from settings_ui import open_settings
 
 
-class Mate(QWidget):
+class Lixie(QWidget):
     def __init__(self):
         super().__init__()
 
@@ -164,7 +164,7 @@ class Mate(QWidget):
         settings_action = menu.addAction("Settings...")
         settings_action.triggered.connect(
             lambda: open_settings(
-                mate=self,
+                lixie=self,
                 triggers=self.triggers,
             )
         )
@@ -172,7 +172,7 @@ class Mate(QWidget):
         update_action = menu.addAction("Check for Updates...")
         update_action.triggered.connect(
             lambda: open_settings(
-                mate=self,
+                lixie=self,
                 triggers=self.triggers,
                 check_updates=True,
             )
