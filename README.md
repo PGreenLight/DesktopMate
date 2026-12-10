@@ -6,7 +6,7 @@ Lixie Pixelart Companion Lightwight and Ready to Keep You Company Day & Night
 
 ## Lixies
 
-A Pal For everyone
+A Lixie For everyone
 
 - **guardian** Always angry, but she protect you from everyone 
 
@@ -22,7 +22,7 @@ A Pal For everyone
 
 ## Features
 
-- **Intractions**:
+- **Interactions**:
   - **Petting**: hey pet me sometimes
   - **Toss**: You could throw me but be gentle 
   - **Walking around**: i wanna walk and u can't do anything about it
@@ -37,12 +37,12 @@ A Pal For everyone
 - Linux (X11 or Wayland with XWayland)
 - Python 3.8+
 
-### Installtion
+### installation
 
 ```bash
-git clone https://github.com/PGreenLight/Greenpal.git
-cd Greenpal
-python -m venv .venv && source venv/bin/activate
+git clone https://github.com/PGreenLight/Lixie.git
+cd Lixie
+python -m venv .venv && source .venv/bin/activate
 pip install PyQt5 Pillow psutil
 python3 main.py
 ```
@@ -56,7 +56,7 @@ python3 main.py
 | **Toss** | Drag and Fling |
 | **Wakey wakey** | Click, pet or drag |
 | **Open Menu** | Right-click the companion or system tray icon |
-| **Switch Companion** | Select Your favourite from menu | 
+| **Switch Companion** | Select Your favorite from menu | 
 | **Pause** | Toggle **Pause** in the menu |
 | **Quit** | focus the window and press `Q` |
 
