@@ -1,3 +1,6 @@
+
+<a href="url"><img src="custom-assets/Assets/lixie-logo.png"></a>
+
 # Lixie
 
 Lixie Pixelart Companion Lightwight and Ready to Keep You Company Day & Night 
