@@ -1,5 +1,9 @@
 
 <a href="url"><img src="custom-assets/Assets/lixie-logo.png"></a>
+---
+![GitHub Repo stars](https://img.shields.io/github/stars/pgreenlight/lixie?style=flat&color=green)
+![GitHub License](https://img.shields.io/github/license/pgreenlight/lixie?style=flat&color=green)
+![GitHub contributors](https://img.shields.io/github/contributors/pgreenlight/lixie?style=flat&color=green)
 
 # Lixie
 
