@@ -1,5 +1,5 @@
 
-<a href="url"><img src="custom-assets/Assets/lixie-logo.png"></a>
+<a href="https://github.com/PGreenLight/Lixie"><img src="custom-assets/Assets/lixie-logo.png"></a>
 ---
 <p align="center">
   <img src="https://img.shields.io/github/stars/pgreenlight/lixie?style=for-the-badge&color=gold" alt="GitHub Repo stars" />
@@ -9,7 +9,7 @@
 
 # Lixie
 
-Lixie Pixelart Companion Lightwight and Ready to Keep You Company Day & Night 
+Lixie Pixelart Companion Lightweight and Ready to Keep You Company Day & Night 
 
 ---
 
