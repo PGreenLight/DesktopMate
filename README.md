@@ -2,9 +2,9 @@
 <a href="url"><img src="custom-assets/Assets/lixie-logo.png"></a>
 ---
 <p align="center">
-  <img align="left" src="https://img.shields.io/github/stars/pgreenlight/lixie?style=flat&color=green" alt="GitHub Repo stars" />
-  <img src="https://img.shields.io/github/license/pgreenlight/lixie?style=flat&color=green" alt="GitHub License" />
-  <img align="right" src="https://img.shields.io/github/contributors/pgreenlight/lixie?style=flat&color=green" alt="GitHub contributors" />
+  <img src="https://img.shields.io/github/stars/pgreenlight/lixie?style=for-the-badge&color=gold" alt="GitHub Repo stars" />
+  <img src="https://img.shields.io/github/license/pgreenlight/lixie?style=for-the-badge&color=blue" alt="GitHub License" />
+  <img src="https://img.shields.io/github/contributors/pgreenlight/lixie?style=for-the-badge&color=green" alt="GitHub contributors" />
 </p>
 
 # Lixie
