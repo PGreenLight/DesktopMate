@@ -3,7 +3,7 @@ This guide is about how to make you're own spritesheets for Lixie and use them j
  
 # Skills
 - Pixelart
-- Mediuem Python syntax
+- Medium Python syntax
 
 # The Grid
 ![Grid Picture](Assets/GuideAsset.png)
